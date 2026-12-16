@@ -8,7 +8,7 @@
 	moruConditionName	Name	Controlled vocabulary term		text	4	#VALUE	TRUE	FALSE	FALSE	TRUE	TRUE	FALSE	moruCondition	customMORU	
 	moruConditionType	Type	The thesaurus defining the condition		text	5	(#VALUE)	TRUE	TRUE	FALSE	TRUE	TRUE	FALSE	moruCondition	customMORU	
 	moruConditionNameUri	URL	A URL to the controlled vocabulary term in the thesaurus	https://	url	6	<a href="#VALUE" target="_blank" rel="noopener">#VALUE</a>	FALSE	FALSE	FALSE	FALSE	TRUE	FALSE	moruCondition	customMORU	
-	moruIntervention	Intervention	A specific treatment, procedure, or action being tested in the study to determine its effectiveness in preventing, diagnosing, or treating a particular health condition or disease		none	7		FALSE	TRUE	TRUE	FALSE	TRUE	FALSE		customMORU	
+	moruIntervention	Intervention	A specific treatment, procedure, or action being tested in the study to determine its effectiveness in preventing, diagnosing, or treating a particular health condition or disease		none	7		FALSE	FALSE	TRUE	FALSE	TRUE	FALSE		customMORU	
 	moruInterventionCategory	Category	Broad classification		text	8	#VALUE:	TRUE	TRUE	FALSE	TRUE	TRUE	FALSE	moruIntervention	customMORU	
 	moruInterventionName	Name	Controlled vocabulary term		text	9	#VALUE	TRUE	FALSE	FALSE	TRUE	TRUE	FALSE	moruIntervention	customMORU	
 	moruInterventionType	Type	The thesaurus defining the intervention		text	10	(#VALUE)	TRUE	TRUE	FALSE	TRUE	TRUE	FALSE	moruIntervention	customMORU	
